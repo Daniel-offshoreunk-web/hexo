@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+checkpoints/*.pt
+checkpoints/*.pkl
+checkpoints/runs/
+checkpoints/replay_buffer.pkl
+
+data/*.jsonl
+data/*.csv
+
+.DS_Store
+*.onnx

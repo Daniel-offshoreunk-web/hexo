@@ -1,0 +1,2 @@
+[2026-05-19 21:39:21 UTC] Seal data: 34675 games in data/seal_games.jsonl (16M)
+[2026-05-19 21:39:21 UTC] Phase 1: SFT config=fast epochs=5 batch=128 max_games=999999

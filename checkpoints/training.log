@@ -1,0 +1,1027 @@
+
+--- started 2026-05-18 17:40:57 ---
+Traceback (most recent call last):
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1088, in _seal_worker
+    result = self._play_vs_ramora_batch(
+        n_ramora, current_sims, replay_buffer, collected_samples)
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1475, in _play_vs_ramora_batch
+    from opponents.ramora.adapter import create_ramora_bot, play_match
+ModuleNotFoundError: No module named 'opponents'
+Profile cpu-only: {'batch_size': 64, 'workers': 2, 'mcts_sims': 50, 'games_per_iter': 10}
+Checkpoints → /home/daniel/Projects/hexo/checkpoints
+[17:40:58] 
+============================================================
+[17:40:58]   ORCA TRAINING PIPELINE
+[17:40:58] ============================================================
+[17:40:58]   Network:     fast (655,740 params)
+[17:40:58]   Device:      cpu
+[17:40:58]   Iterations:  10000
+[17:40:58]   Games/iter:  10
+[17:40:58]   Train steps: 200/iter
+[17:40:58]   Run dir:     runs/2026-05-18_17-40-58
+[17:40:58]   Manifest: runs/2026-05-18_17-40-58/manifest.json
+[17:40:58]   Engine:      C engine (v2)
+[17:40:58]   Mixed precision: OFF (cpu)
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+[17:40:59]   Failed to resume: Error(s) in loading state_dict for HexNet:
+	size mismatch for conv_init.weight: copying a param with shape torch.Size([128, 7, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 7, 3, 3]).
+	size mismatch for bn_init.weight: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for bn_init.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for bn_init.running_mean: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for bn_init.running_var: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.0.conv1.weight: copying a param with shape torch.Size([128, 128, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 64, 3, 3]).
+	size mismatch for res_blocks.0.bn1.weight: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.0.bn1.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.0.bn1.running_mean: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.0.bn1.running_var: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.0.conv2.weight: copying a param with shape torch.Size([128, 128, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 64, 3, 3]).
+	size mismatch for res_blocks.0.bn2.weight: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.0.bn2.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.0.bn2.running_mean: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.0.bn2.running_var: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.1.conv1.weight: copying a param with shape torch.Size([128, 128, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 64, 3, 3]).
+	size mismatch for res_blocks.1.bn1.weight: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.1.bn1.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.1.bn1.running_mean: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.1.bn1.running_var: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.1.conv2.weight: copying a param with shape torch.Size([128, 128, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 64, 3, 3]).
+	size mismatch for res_blocks.1.bn2.weight: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.1.bn2.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.1.bn2.running_mean: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.1.bn2.running_var: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.2.conv1.weight: copying a param with shape torch.Size([128, 128, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 64, 3, 3]).
+	size mismatch for res_blocks.2.bn1.weight: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.2.bn1.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.2.bn1.running_mean: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.2.bn1.running_var: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.2.conv2.weight: copying a param with shape torch.Size([128, 128, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 64, 3, 3]).
+	size mismatch for res_blocks.2.bn2.weight: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.2.bn2.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.2.bn2.running_mean: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.2.bn2.running_var: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.3.conv1.weight: copying a param with shape torch.Size([128, 128, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 64, 3, 3]).
+	size mismatch for res_blocks.3.bn1.weight: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.3.bn1.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.3.bn1.running_mean: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.3.bn1.running_var: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.3.conv2.weight: copying a param with shape torch.Size([128, 128, 3, 3]) from checkpoint, the shape in current model is torch.Size([64, 64, 3, 3]).
+	size mismatch for res_blocks.3.bn2.weight: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.3.bn2.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.3.bn2.running_mean: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for res_blocks.3.bn2.running_var: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([64]).
+	size mismatch for policy_conv.weight: copying a param with shape torch.Size([2, 128, 1, 1]) from checkpoint, the shape in current model is torch.Size([2, 64, 1, 1]).
+	size mismatch for value_conv.weight: copying a param with shape torch.Size([1, 128, 1, 1]) from checkpoint, the shape in current model is torch.Size([1, 64, 1, 1]).
+	size mismatch for threat_conv.weight: copying a param with shape torch.Size([1, 128, 1, 1]) from checkpoint, the shape in current model is torch.Size([1, 64, 1, 1]). -- starting fresh
+[17:40:59]   Workers:     2
+[17:40:59]   LR:          0.00100
+[17:40:59] ============================================================
+
+[17:40:59]   +-- Iter 1/10000 | sims=50 | games=10 | lr=0.0010 | 0.0h
+[17:40:59]   |  Human games: not found
+[17:41:01]   |  ONNX export: 2.6s
+[17:41:01]   |  Training skipped: buffer too small (0<512)
+[17:41:01]   |  SealBot thread error: No module named 'opponents'
+[17:41:01]   |  Game mix: 3 normal + 0 catalog + 0 endgame + 0 formation + 2 sequence
+[17:41:01]   |  Dispatching 2 workers: [2, 3]
+[17:41:01]   |  Self-play: V2 (C engine + MCTS 50 sims)...
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+Traceback (most recent call last):
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1088, in _seal_worker
+    result = self._play_vs_ramora_batch(
+        n_ramora, current_sims, replay_buffer, collected_samples)
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1475, in _play_vs_ramora_batch
+    from opponents.ramora.adapter import create_ramora_bot, play_match
+ModuleNotFoundError: No module named 'opponents'
+[17:41:01]   |  3 futures (2 games each)
+[17:41:03]   |  worker error #1 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:03]   |  worker error #2 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:03]   |  worker error #3 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:03]   |  3 worker(s) failed
+[17:41:03]   |  Self-play done: 0 games, 0 samples, 1.6s (0.0 games/s)
+[17:41:03]   |  Wins: P0=0 P1=0 draw=0
+[17:41:03]   |  Augmentation: +0 samples (0.0s) -> buffer=0/400000
+[17:41:03]   |  Iteration 1 complete: loss=0.0000 elo=1000 games=0 samples=0
+[17:41:03]   |  AutoTuner: no changes
+[17:41:03]   |  Buffer: 0 samples | RAM 73.5% (12.0/16.4GB)
+[17:41:03]   |  Timing: ramora=0.0s sp=1.6s train=0.0s total=4.1s
+[17:41:03]   +-- Iter 1 done: 4.1s | 0 games | 0 samples
+[17:41:03]
+[17:41:03]   Checkpoint saved: hex_checkpoint_1.pt + buffer (0 samples)
+[17:41:03]   +-- Iter 2/10000 | sims=50 | games=10 | lr=0.0010 | 0.0h
+[17:41:03]   |  ETA: 11.5h (avg 4s/iter over last 1)
+[17:41:04]   |  ONNX export: 1.2s
+[17:41:04]   |  Training skipped: buffer too small (0<512)
+[17:41:04]   |  SealBot thread error: No module named 'opponents'
+[17:41:04]   |  Game mix: 3 normal + 0 catalog + 0 endgame + 0 formation + 2 sequence
+[17:41:04]   |  Dispatching 2 workers: [2, 3]
+[17:41:04]   |  Self-play: V2 (C engine + MCTS 50 sims)...
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+Traceback (most recent call last):
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1088, in _seal_worker
+    result = self._play_vs_ramora_batch(
+        n_ramora, current_sims, replay_buffer, collected_samples)
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1475, in _play_vs_ramora_batch
+    from opponents.ramora.adapter import create_ramora_bot, play_match
+ModuleNotFoundError: No module named 'opponents'
+[17:41:04]   |  3 futures (2 games each)
+[17:41:05]   |  worker error #4 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:05]   |  worker error #5 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:05]   |  worker error #6 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:05]   |  3 worker(s) failed
+[17:41:05]   |  Self-play done: 0 games, 0 samples, 1.4s (0.0 games/s)
+[17:41:05]   |  Wins: P0=0 P1=0 draw=0
+[17:41:05]   |  Augmentation: +0 samples (0.0s) -> buffer=0/400000
+[17:41:05]   |  Iteration 2 complete: loss=0.0000 elo=1000 games=0 samples=0
+[17:41:05]   |  AutoTuner: no changes
+[17:41:05]   |  Buffer: 0 samples | RAM 72.3% (11.8/16.4GB)
+[17:41:05]   |  Timing: ramora=0.0s sp=1.4s train=0.0s total=2.7s
+[17:41:05]   +-- Iter 2 done: 2.7s | 0 games | 0 samples
+[17:41:05]
+[17:41:05]   Checkpoint saved: hex_checkpoint_2.pt + buffer (0 samples)
+[17:41:05]   +-- Iter 3/10000 | sims=50 | games=10 | lr=0.0010 | 0.0h
+[17:41:05]   |  ETA: 9.5h (avg 3s/iter over last 2)
+[17:41:07]   |  ONNX export: 1.2s
+[17:41:07]   |  Training skipped: buffer too small (0<512)
+[17:41:07]   |  SealBot thread error: No module named 'opponents'
+[17:41:07]   |  Game mix: 3 normal + 0 catalog + 0 endgame + 0 formation + 2 sequence
+[17:41:07]   |  Dispatching 2 workers: [2, 3]
+[17:41:07]   |  Self-play: V2 (C engine + MCTS 50 sims)...
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+Traceback (most recent call last):
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1088, in _seal_worker
+    result = self._play_vs_ramora_batch(
+        n_ramora, current_sims, replay_buffer, collected_samples)
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1475, in _play_vs_ramora_batch
+    from opponents.ramora.adapter import create_ramora_bot, play_match
+ModuleNotFoundError: No module named 'opponents'
+[17:41:07]   |  3 futures (2 games each)
+[17:41:08]   |  worker error #7 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:08]   |  worker error #8 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:08]   |  worker error #9 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:08]   |  3 worker(s) failed
+[17:41:08]   |  Self-play done: 0 games, 0 samples, 1.3s (0.0 games/s)
+[17:41:08]   |  Wins: P0=0 P1=0 draw=0
+[17:41:08]   |  Augmentation: +0 samples (0.0s) -> buffer=0/400000
+[17:41:08]   |  Iteration 3 complete: loss=0.0000 elo=1000 games=0 samples=0
+[17:41:08]   |  AutoTuner: no changes
+[17:41:08]   |  Buffer: 0 samples | RAM 72.8% (11.9/16.4GB)
+[17:41:08]   |  Timing: ramora=0.0s sp=1.3s train=0.0s total=2.6s
+[17:41:08]   +-- Iter 3 done: 2.6s | 0 games | 0 samples
+[17:41:08]
+[17:41:08]   Checkpoint saved: hex_checkpoint_3.pt + buffer (0 samples)
+[17:41:08]   +-- Iter 4/10000 | sims=50 | games=10 | lr=0.0010 | 0.0h
+[17:41:08]   |  ETA: 8.7h (avg 3s/iter over last 3)
+[17:41:09]   |  ONNX export: 1.3s
+[17:41:09]   |  Training skipped: buffer too small (0<512)
+[17:41:09]   |  SealBot thread error: No module named 'opponents'
+[17:41:09]   |  Game mix: 3 normal + 0 catalog + 0 endgame + 0 formation + 2 sequence
+[17:41:09]   |  Dispatching 2 workers: [2, 3]
+[17:41:09]   |  Self-play: V2 (C engine + MCTS 50 sims)...
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+Traceback (most recent call last):
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1088, in _seal_worker
+    result = self._play_vs_ramora_batch(
+        n_ramora, current_sims, replay_buffer, collected_samples)
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1475, in _play_vs_ramora_batch
+    from opponents.ramora.adapter import create_ramora_bot, play_match
+ModuleNotFoundError: No module named 'opponents'
+[17:41:09]   |  3 futures (2 games each)
+[17:41:11]   |  worker error #10 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:11]   |  worker error #11 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:11]   |  worker error #12 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:11]   |  3 worker(s) failed
+[17:41:11]   |  Self-play done: 0 games, 0 samples, 1.4s (0.0 games/s)
+[17:41:11]   |  Wins: P0=0 P1=0 draw=0
+[17:41:11]   |  Augmentation: +0 samples (0.0s) -> buffer=0/400000
+[17:41:11]   |  Iteration 4 complete: loss=0.0000 elo=1000 games=0 samples=0
+[17:41:11]   |  AutoTuner: no changes
+[17:41:11]   |  Buffer: 0 samples | RAM 74.7% (12.2/16.4GB)
+[17:41:11]   |  Timing: ramora=0.0s sp=1.4s train=0.0s total=2.6s
+[17:41:11]   +-- Iter 4 done: 2.6s | 0 games | 0 samples
+[17:41:11]
+[17:41:11]   Checkpoint saved: hex_checkpoint_4.pt + buffer (0 samples)
+[17:41:11]   +-- Iter 5/10000 | sims=50 | games=10 | lr=0.0010 | 0.0h
+[17:41:11]   |  ETA: 8.4h (avg 3s/iter over last 4)
+[17:41:12]   |  ONNX export: 1.2s
+[17:41:12]   |  Training skipped: buffer too small (0<512)
+[17:41:12]   |  SealBot thread error: No module named 'opponents'
+[17:41:12]   |  Game mix: 3 normal + 0 catalog + 0 endgame + 0 formation + 2 sequence
+[17:41:12]   |  Dispatching 2 workers: [2, 3]
+[17:41:12]   |  Self-play: V2 (C engine + MCTS 50 sims)...
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+Traceback (most recent call last):
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1088, in _seal_worker
+    result = self._play_vs_ramora_batch(
+        n_ramora, current_sims, replay_buffer, collected_samples)
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1475, in _play_vs_ramora_batch
+    from opponents.ramora.adapter import create_ramora_bot, play_match
+ModuleNotFoundError: No module named 'opponents'
+[17:41:12]   |  3 futures (2 games each)
+[17:41:13]   |  worker error #13 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:13]   |  worker error #14 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:13]   |  worker error #15 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:13]   |  3 worker(s) failed
+[17:41:13]   |  Self-play done: 0 games, 0 samples, 1.4s (0.0 games/s)
+[17:41:13]   |  Wins: P0=0 P1=0 draw=0
+[17:41:13]   |  Augmentation: +0 samples (0.0s) -> buffer=0/400000
+[17:41:13]   |  Iteration 5 complete: loss=0.0000 elo=1000 games=0 samples=0
+[17:41:13]   |  AutoTuner: no changes
+[17:41:13]   |  Buffer: 0 samples | RAM 74.2% (12.2/16.4GB)
+[17:41:13]   |  Timing: ramora=0.0s sp=1.4s train=0.0s total=2.6s
+[17:41:13]   +-- Iter 5 done: 2.6s | 0 games | 0 samples
+[17:41:13]
+[17:41:13]   Checkpoint saved: hex_checkpoint_5.pt + buffer (0 samples)
+[17:41:13]   +-- Iter 6/10000 | sims=50 | games=10 | lr=0.0010 | 0.0h
+[17:41:13]   |  ETA: 8.1h (avg 3s/iter over last 5)
+[17:41:15]   |  ONNX export: 1.4s
+[17:41:15]   |  Training skipped: buffer too small (0<512)
+[17:41:15]   |  SealBot thread error: No module named 'opponents'
+[17:41:15]   |  Game mix: 3 normal + 0 catalog + 0 endgame + 0 formation + 2 sequence
+[17:41:15]   |  Dispatching 2 workers: [2, 3]
+[17:41:15]   |  Self-play: V2 (C engine + MCTS 50 sims)...
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+Traceback (most recent call last):
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1088, in _seal_worker
+    result = self._play_vs_ramora_batch(
+        n_ramora, current_sims, replay_buffer, collected_samples)
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1475, in _play_vs_ramora_batch
+    from opponents.ramora.adapter import create_ramora_bot, play_match
+ModuleNotFoundError: No module named 'opponents'
+[17:41:15]   |  3 futures (2 games each)
+[17:41:16]   |  worker error #16 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:16]   |  worker error #17 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:16]   |  worker error #18 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:16]   |  3 worker(s) failed
+[17:41:16]   |  Self-play done: 0 games, 0 samples, 1.5s (0.0 games/s)
+[17:41:16]   |  Wins: P0=0 P1=0 draw=0
+[17:41:16]   |  Augmentation: +0 samples (0.0s) -> buffer=0/400000
+[17:41:16]   |  Iteration 6 complete: loss=0.0000 elo=1000 games=0 samples=0
+[17:41:16]   |  AutoTuner: no changes
+[17:41:16]   |  Buffer: 0 samples | RAM 71.7% (11.7/16.4GB)
+[17:41:16]   |  Timing: ramora=0.0s sp=1.5s train=0.0s total=2.9s
+[17:41:16]   +-- Iter 6 done: 2.9s | 0 games | 0 samples
+[17:41:16]
+[17:41:16]   Checkpoint saved: hex_checkpoint_6.pt + buffer (0 samples)
+[17:41:16]   +-- Iter 7/10000 | sims=50 | games=10 | lr=0.0010 | 0.0h
+[17:41:16]   |  ETA: 8.1h (avg 3s/iter over last 6)
+[17:41:18]   |  ONNX export: 1.3s
+[17:41:18]   |  Training skipped: buffer too small (0<512)
+[17:41:18]   |  SealBot thread error: No module named 'opponents'
+[17:41:18]   |  Game mix: 3 normal + 0 catalog + 0 endgame + 0 formation + 2 sequence
+[17:41:18]   |  Dispatching 2 workers: [2, 3]
+[17:41:18]   |  Self-play: V2 (C engine + MCTS 50 sims)...
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+Traceback (most recent call last):
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1088, in _seal_worker
+    result = self._play_vs_ramora_batch(
+        n_ramora, current_sims, replay_buffer, collected_samples)
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1475, in _play_vs_ramora_batch
+    from opponents.ramora.adapter import create_ramora_bot, play_match
+ModuleNotFoundError: No module named 'opponents'
+[17:41:18]   |  3 futures (2 games each)
+[17:41:19]   |  worker error #19 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:19]   |  worker error #20 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:19]   |  worker error #21 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:19]   |  3 worker(s) failed
+[17:41:19]   |  Self-play done: 0 games, 0 samples, 1.4s (0.0 games/s)
+[17:41:19]   |  Wins: P0=0 P1=0 draw=0
+[17:41:19]   |  Augmentation: +0 samples (0.0s) -> buffer=0/400000
+[17:41:19]   |  Iteration 7 complete: loss=0.0000 elo=1000 games=0 samples=0
+[17:41:19]   |  AutoTuner: no changes
+[17:41:19]   |  Buffer: 0 samples | RAM 71.3% (11.7/16.4GB)
+[17:41:19]   |  Timing: ramora=0.0s sp=1.4s train=0.0s total=2.7s
+[17:41:19]   +-- Iter 7 done: 2.7s | 0 games | 0 samples
+[17:41:19]
+[17:41:19]   Checkpoint saved: hex_checkpoint_7.pt + buffer (0 samples)
+[17:41:19]   +-- Iter 8/10000 | sims=50 | games=10 | lr=0.0010 | 0.0h
+[17:41:19]   |  ETA: 8.0h (avg 3s/iter over last 7)
+[17:41:20]   |  ONNX export: 1.4s
+[17:41:20]   |  Training skipped: buffer too small (0<512)
+[17:41:20]   |  SealBot thread error: No module named 'opponents'
+[17:41:20]   |  Game mix: 3 normal + 0 catalog + 0 endgame + 0 formation + 2 sequence
+[17:41:20]   |  Dispatching 2 workers: [2, 3]
+[17:41:20]   |  Self-play: V2 (C engine + MCTS 50 sims)...
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+  OK: Migrating 64->128 filters, expanding network...
+  OK: Network expanded: 64->128 filters
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/daniel/Projects/hexo/hexo_nn/train.py", line 108, in <module>
+    trainer.run()
+    ^^^^^^
+  File "/home/daniel/Projects/hexo/hexo_nn/train.py", line 103, in main
+    use_curriculum=True,
+    ^^^^^^^^^
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1048, in run
+    export_onnx(self.net, onnx_path)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/network.py", line 463, in export_onnx
+    torch.onnx.export(
+    ~~~~~~~~~~~~~~~~~^
+        wrapper, dummy, path,
+        ^^^^^^^^^^^^^^^^^^^^^
+        input_names=['state'],
+        ^^^^^^^^^^^^^^^^^^^^^^
+        output_names=['policy', 'value'],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/daniel/.local/lib/python3.14/site-packages/torch/onnx/__init__.py", line 291, in export
+    return _compat.export_compat(
+           ~~~~~~~~~~~~~~~~~~~~~^
+        model,
+        ^^^^^^
+    ...<18 lines>...
+        artifacts_dir=artifacts_dir,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/daniel/.local/lib/python3.14/site-packages/torch/onnx/_internal/exporter/_compat.py", line 161, in export_compat
+    onnx_program = _core.export(
+        model,
+    ...<13 lines>...
+        opset_version=opset_version,
+    )
+  File "/home/daniel/.local/lib/python3.14/site-packages/torch/onnx/_internal/exporter/_flags.py", line 27, in wrapper
+    return func(*args, **kwargs)
+  File "/home/daniel/.local/lib/python3.14/site-packages/torch/onnx/_internal/exporter/_core.py", line 1460, in export
+    decomposed_program = _prepare_exported_program_for_export(
+        program, registry=registry
+    )
+  File "/home/daniel/.local/lib/python3.14/site-packages/torch/onnx/_internal/exporter/_core.py", line 1005, in _prepare_exported_program_for_export
+    exported_program = _fx_passes.decompose_with_registry(
+        exported_program, registry
+    )
+  File "/home/daniel/.local/lib/python3.14/site-packages/torch/onnx/_internal/exporter/_fx_passes.py", line 19, in decompose_with_registry
+    return exported_program.run_decompositions(decomp_table)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/daniel/.local/lib/python3.14/site-packages/torch/export/exported_program.py", line 124, in wrapper
+    return fn(*args, **kwargs)
+  File "/home/daniel/.local/lib/python3.14/site-packages/torch/export/exported_program.py", line 1528, in run_decompositions
+    ) = _split_decomp_table_to_cia_and_python_decomp(_decomp_table)
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/daniel/.local/lib/python3.14/site-packages/torch/export/exported_program.py", line 278, in _split_decomp_table_to_cia_and_python_decomp
+    all_preservable_cia_ops = set(_collect_all_valid_cia_ops())
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/daniel/.local/lib/python3.14/site-packages/torch/_export/utils.py", line 1386, in _collect_all_valid_cia_ops
+    cia_ops |= _collect_all_valid_cia_ops_for_namespace(op_namespace)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/daniel/.local/lib/python3.14/site-packages/torch/_export/utils.py", line 1348, in _collect_all_valid_cia_ops_for_namespace
+    _materialize_cpp_cia_ops()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/daniel/.local/lib/python3.14/site-packages/torch/_export/utils.py", line 1299, in _materialize_cpp_cia_ops
+    _ = getattr(getattr(getattr(torch.ops, namespace), op_name), op_overload_name)
+KeyboardInterrupt
+[17:41:20]   |  3 futures (2 games each)
+[17:41:22]   |  worker error #22 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:22]   |  worker error #23 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:22]   |  worker error #24 (selfplay_v2: RuntimeError) -> runs/2026-05-18_17-40-58/workers.log
+[17:41:22]   |  3 worker(s) failed
+[17:41:22]   |  Self-play done: 0 games, 0 samples, 1.9s (0.0 games/s)
+[17:41:22]   |  Wins: P0=0 P1=0 draw=0
+[17:41:22]   |  Augmentation: +0 samples (0.0s) -> buffer=0/400000
+[17:41:22]   |  Iteration 8 complete: loss=0.0000 elo=1000 games=0 samples=0
+[17:41:22]   |  AutoTuner: no changes
+[17:41:22]   |  Buffer: 0 samples | RAM 73.7% (12.1/16.4GB)
+[17:41:22]   |  Timing: ramora=0.0s sp=1.9s train=0.0s total=3.3s
+[17:41:22]   +-- Iter 8 done: 3.3s | 0 games | 0 samples
+[17:41:22]
+[17:41:22]   Checkpoint saved: hex_checkpoint_8.pt + buffer (0 samples)
+[17:41:22]   +-- Iter 9/10000 | sims=50 | games=10 | lr=0.0010 | 0.0h
+[17:41:22]   |  ETA: 8.2h (avg 3s/iter over last 8)
+
+--- started 2026-05-18 17:41:26 ---
+Traceback (most recent call last):
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1088, in _seal_worker
+    result = self._play_vs_ramora_batch(
+        n_ramora, current_sims, replay_buffer, collected_samples)
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1475, in _play_vs_ramora_batch
+    from opponents.ramora.adapter import create_ramora_bot, play_match
+ModuleNotFoundError: No module named 'opponents'
+Profile cpu-only: {'batch_size': 64, 'workers': 2, 'mcts_sims': 50, 'games_per_iter': 10}
+Checkpoints → /home/daniel/Projects/hexo/checkpoints
+[17:41:28] 
+============================================================
+[17:41:28]   ORCA TRAINING PIPELINE
+[17:41:28] ============================================================
+[17:41:28]   Network:     standard (3,909,308 params)
+[17:41:28]   Device:      cpu
+[17:41:28]   Iterations:  10000
+[17:41:28]   Games/iter:  10
+[17:41:28]   Train steps: 200/iter
+[17:41:28]   Run dir:     runs/2026-05-18_17-41-28
+[17:41:28]   Manifest: runs/2026-05-18_17-41-28/manifest.json
+[17:41:28]   Engine:      C engine (v2)
+[17:41:29]   Mixed precision: OFF (cpu)
+[17:41:29]   Fresh start (--fresh)
+[17:41:29]   Workers:     2
+[17:41:29]   LR:          0.00100
+[17:41:29] ============================================================
+
+[17:41:29]   +-- Iter 1/10000 | sims=50 | games=10 | lr=0.0010 | 0.0h
+[17:41:29]   |  Human games: not found
+[17:41:32]   |  ONNX export: 3.3s
+[17:41:32]   |  Training skipped: buffer too small (0<512)
+[17:41:32]   |  SealBot thread error: No module named 'opponents'
+[17:41:32]   |  Game mix: 5 normal + 0 catalog + 1 endgame + 1 formation + 2 sequence
+[17:41:32]   |  Dispatching 2 workers: [4, 5]
+[17:41:32]   |  Self-play: V2 (C engine + MCTS 50 sims)...
+  |  [Worker 48066] loaded in 0.0s on cpu, playing 2 games (50 sims)
+  |  [W48066] game 1/2: P1 200mv 546.0s (2.73s/mv)
+  |  [W48066] game 2/2: P0 110mv 211.5s (1.92s/mv)
+  |  [Worker 48066] loaded in 0.1s on cpu, playing 2 games (50 sims)
+  |  [W48066] game 1/2: P1 194mv 376.6s (1.94s/mv)
+  |  [W48066] game 2/2: P1 193mv 384.7s (1.99s/mv)
+  |  [Worker 48070] loaded in 0.1s on cpu, playing 2 games (50 sims)
+  |  [W48070] game 1/2: P1 200mv 544.5s (2.72s/mv)
+  |  [W48070] game 2/2: P1 111mv 215.5s (1.94s/mv)
+  |  [Worker 48070] loaded in 0.1s on cpu, playing 2 games (50 sims)
+  |  [W48070] game 1/2: P1 119mv 222.9s (1.87s/mv)
+  |  [W48070] game 2/2: P0 92mv 177.8s (1.93s/mv)
+  |  [Worker 48070] loaded in 0.1s on cpu, playing 1 games (50 sims)
+  |  [W48070] game 1/1: P1 187mv 376.4s (2.01s/mv)
+Traceback (most recent call last):
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1088, in _seal_worker
+    result = self._play_vs_ramora_batch(
+        n_ramora, current_sims, replay_buffer, collected_samples)
+  File "/home/daniel/.local/lib/python3.14/site-packages/orca/train.py", line 1475, in _play_vs_ramora_batch
+    from opponents.ramora.adapter import create_ramora_bot, play_match
+ModuleNotFoundError: No module named 'opponents'
+
+--- started 2026-05-18 19:01:30 ---
+Threat-aware training: policy blend + blocking priority + AB hybrid
+Profile cpu-only: {'batch_size': 64, 'workers': 2, 'mcts_sims': 50, 'games_per_iter': 10}
+Checkpoints → /home/daniel/Projects/hexo/checkpoints
+[19:01:34] 
+============================================================
+[19:01:34]   ORCA TRAINING PIPELINE
+[19:01:34] ============================================================
+[19:01:34]   Network:     standard (3,909,308 params)
+[19:01:34]   Device:      cpu
+[19:01:34]   Iterations:  10000
+[19:01:34]   Games/iter:  10
+[19:01:34]   Train steps: 200/iter
+[19:01:34]   Run dir:     runs/2026-05-18_19-01-34
+[19:01:34]   Manifest: runs/2026-05-18_19-01-34/manifest.json
+[19:01:34]   Engine:      C engine (v2)
+[19:01:37]   Mixed precision: OFF (cpu)
+[19:01:37]   Fresh start (--fresh)
+[19:01:37]   Workers:     1
+[19:01:37]   LR:          0.00100
+[19:01:37] ============================================================
+
+[19:01:37]   +-- Iter 1/10000 | sims=50 | games=10 | lr=0.0010 | 0.0h
+[19:01:37]   |  Human games: not found
+[19:01:44]   |  ONNX export: 6.6s
+[19:01:44]   |  Training skipped: buffer too small (0<512)
+[19:01:44]   |  Game mix: 5 normal + 0 catalog + 1 endgame + 1 formation + 2 sequence
+[19:01:44]   |  Dispatching 1 workers: [9]
+[19:01:44]   |  Self-play: V2 (C engine + MCTS 50 sims)...
+Hardware: 16GB RAM, 8 CPU, no CUDA (see HARDWARE.md)
+Training: config=standard iters=10000 games/iter=8 sims=35 workers=1 profile=cpu-only
+
+=== resumed 2026-05-19T17:03:45-05:00 ===
+Hardware: 16GB RAM, 8 CPU, no CUDA (see HARDWARE.md)
+Training: config=standard iters=10000 games/iter=8 sims=35 workers=1 profile=cpu-only
+Threat-aware training: policy blend + blocking priority + AB hybrid
+Profile cpu-only: {'batch_size': 64, 'workers': 2, 'mcts_sims': 50, 'games_per_iter': 10}
+Checkpoints → /home/daniel/Projects/hexo/checkpoints
+[17:03:46] 
+============================================================
+[17:03:46]   ORCA TRAINING PIPELINE
+[17:03:46] ============================================================
+[17:03:46]   Network:     standard (3,909,308 params)
+[17:03:46]   Device:      cpu
+[17:03:46]   Iterations:  10000
+[17:03:46]   Games/iter:  10
+[17:03:46]   Train steps: 200/iter
+[17:03:46]   Run dir:     runs/2026-05-19_17-03-46
+[17:03:46]   Manifest: runs/2026-05-19_17-03-46/manifest.json
+[17:03:46]   Engine:      C engine (v2)
+[17:03:48]   Mixed precision: OFF (cpu)
+[17:03:49]     Restored replay buffer: 10068 samples
+[17:03:49]   Resumed from hex_checkpoint_1.pt (iter 1)
+[17:03:49]     ELO: 1000, Games: 9, LR: 0.00100
+[17:03:49]   Workers:     1
+[17:03:49]   LR:          0.00100
+[17:03:49] ============================================================
+
+[17:03:49]   +-- Iter 2/10000 | sims=50 | games=10 | lr=0.0010 | 0.0h
+[17:03:53]   |  ONNX export: 3.5s
+[17:03:53]   |  Training: 200 steps on cpu (batch=512, buffer=10068)...
+
+=== restart 2026-05-19T17:30:10-05:00 — batch fix ===
+Hardware: 16GB RAM, 8 CPU, no CUDA (see HARDWARE.md)
+Training: config=standard iters=10000 games/iter=8 sims=35 workers=1 profile=cpu-only
+Threat-aware training: policy blend + blocking priority + AB hybrid
+Profile cpu-only: {'batch_size': 64, 'workers': 2, 'mcts_sims': 50, 'games_per_iter': 10}
+Training batch size: 64 (CPU needs 32–64, not 512)
+Checkpoints → /home/daniel/Projects/hexo/checkpoints
+[17:30:12] 
+============================================================
+[17:30:12]   ORCA TRAINING PIPELINE
+[17:30:12] ============================================================
+[17:30:12]   Network:     standard (3,909,308 params)
+[17:30:12]   Device:      cpu
+[17:30:12]   Iterations:  10000
+[17:30:12]   Games/iter:  10
+[17:30:12]   Train steps: 50/iter
+[17:30:12]   Run dir:     runs/2026-05-19_17-30-12
+[17:30:12]   Manifest: runs/2026-05-19_17-30-12/manifest.json
+[17:30:12]   Engine:      C engine (v2)
+[17:30:13]   Mixed precision: OFF (cpu)
+[17:30:15]     Restored replay buffer: 10068 samples
+[17:30:15]   Resumed from hex_checkpoint_1.pt (iter 1)
+[17:30:15]     ELO: 1000, Games: 9, LR: 0.00100
+[17:30:15]   Workers:     1
+[17:30:15]   LR:          0.00100
+[17:30:15] ============================================================
+
+[17:30:15]   +-- Iter 2/10000 | sims=50 | games=10 | lr=0.0010 | 0.0h
+[17:30:18]   |  ONNX export: 3.4s
+[17:30:18]   |  Training: 200 steps on cpu (batch=64, buffer=10068)...
+
+=== restart 2026-05-19T17:45:42-05:00 — CPU caps (30 steps, log/5) ===
+Hardware: 16GB RAM, 8 CPU, no CUDA (see HARDWARE.md)
+Training: config=standard iters=10000 games/iter=8 sims=35 workers=1 profile=cpu-only
+Profile cpu-only: {'batch_size': 64, 'workers': 1, 'mcts_sims': 35, 'games_per_iter': 8}
+Training batch size: 64 (CPU needs 32–64, not 512)
+CPU training: 30 grad steps/iter, progress every 5 steps
+Checkpoints → /home/daniel/Projects/hexo/checkpoints
+[17:45:44] 
+============================================================
+[17:45:44]   ORCA TRAINING PIPELINE
+[17:45:44] ============================================================
+[17:45:44]   Network:     standard (3,909,308 params)
+[17:45:44]   Device:      cpu
+[17:45:44]   Iterations:  10000
+[17:45:44]   Games/iter:  8
+[17:45:44]   Train steps: 30/iter
+[17:45:44]   Run dir:     runs/2026-05-19_17-45-44
+[17:45:44]   Manifest: runs/2026-05-19_17-45-44/manifest.json
+[17:45:44]   Engine:      C engine (v2)
+[17:45:45]   Mixed precision: OFF (cpu)
+[17:45:47]     Restored replay buffer: 10068 samples
+[17:45:47]   Resumed from hex_checkpoint_1.pt (iter 1)
+[17:45:47]     ELO: 1000, Games: 9, LR: 0.00100
+  CPU: train_steps capped to 30 (checkpoint had 200)
+[17:45:47]   Workers:     1
+[17:45:47]   LR:          0.00100
+[17:45:47] ============================================================
+
+[17:45:47]   +-- Iter 2/10000 | sims=35 | games=8 | lr=0.0010 | 0.0h
+[17:45:52]   |  ONNX export: 4.6s
+[17:45:52]   |  Training: 30 steps on cpu (batch=64, buffer=10068)...
+=== restart 2026-05-19T17:48:14-05:00 — train_step patch ===
+Hardware: 16GB RAM, 8 CPU, no CUDA (see HARDWARE.md)
+Training: config=standard iters=10000 games/iter=8 sims=35 workers=1 profile=cpu-only
+Profile cpu-only: {'batch_size': 64, 'workers': 1, 'mcts_sims': 35, 'games_per_iter': 8}
+Training batch size: 64 (CPU needs 32–64, not 512)
+CPU training: 30 grad steps/iter, progress every 5 steps
+Checkpoints → /home/daniel/Projects/hexo/checkpoints
+[17:48:16] 
+============================================================
+[17:48:16]   ORCA TRAINING PIPELINE
+[17:48:16] ============================================================
+[17:48:16]   Network:     standard (3,909,308 params)
+[17:48:16]   Device:      cpu
+[17:48:16]   Iterations:  10000
+[17:48:16]   Games/iter:  8
+[17:48:16]   Train steps: 30/iter
+[17:48:16]   Run dir:     runs/2026-05-19_17-48-16
+[17:48:16]   Manifest: runs/2026-05-19_17-48-16/manifest.json
+[17:48:16]   Engine:      C engine (v2)
+[17:48:17]   Mixed precision: OFF (cpu)
+[17:48:20]     Restored replay buffer: 10068 samples
+[17:48:20]   Resumed from hex_checkpoint_1.pt (iter 1)
+[17:48:20]     ELO: 1000, Games: 9, LR: 0.00100
+  CPU: train_steps capped to 30 (checkpoint had 200)
+[17:48:20]   Workers:     1
+[17:48:20]   LR:          0.00100
+[17:48:20] ============================================================
+
+[17:48:20]   +-- Iter 2/10000 | sims=35 | games=8 | lr=0.0010 | 0.0h
+[17:48:24]   |  ONNX export: 4.8s
+[17:48:24]   |  Training: 30 steps on cpu (batch=64, buffer=10068)...
+  |    grad step 1 loss=6.7067
+=== restart 2026-05-19T18:13:16-05:00 — batch 32 ===
+Hardware: 16GB RAM, 8 CPU, no CUDA (see HARDWARE.md)
+Training: config=standard iters=10000 games/iter=8 sims=35 workers=1 profile=cpu-only
+Profile cpu-only: {'batch_size': 64, 'workers': 1, 'mcts_sims': 35, 'games_per_iter': 8}
+Training batch size: 32 (CPU needs 32–64, not 512)
+CPU training: 30 grad steps/iter, progress every 5 steps
+Checkpoints → /home/daniel/Projects/hexo/checkpoints
+[18:13:18] 
+============================================================
+[18:13:18]   ORCA TRAINING PIPELINE
+[18:13:18] ============================================================
+[18:13:18]   Network:     standard (3,909,308 params)
+[18:13:18]   Device:      cpu
+[18:13:18]   Iterations:  10000
+[18:13:18]   Games/iter:  8
+[18:13:18]   Train steps: 30/iter
+[18:13:18]   Run dir:     runs/2026-05-19_18-13-18
+[18:13:18]   Manifest: runs/2026-05-19_18-13-18/manifest.json
+[18:13:18]   Engine:      C engine (v2)
+[18:13:20]   Mixed precision: OFF (cpu)
+[18:13:22]     Restored replay buffer: 10068 samples
+[18:13:22]   Resumed from hex_checkpoint_1.pt (iter 1)
+[18:13:22]     ELO: 1000, Games: 9, LR: 0.00100
+  CPU: train_steps capped to 30 (checkpoint had 200)
+[18:13:22]   Workers:     1
+[18:13:22]   LR:          0.00100
+[18:13:22] ============================================================
+
+[18:13:22]   +-- Iter 2/10000 | sims=35 | games=8 | lr=0.0010 | 0.0h
+[18:13:26]   |  ONNX export: 4.4s
+[18:13:26]   |  Training: 30 steps on cpu (batch=32, buffer=10068)...
+  |    grad step 1 loss=6.7683
+  |    grad step 5 loss=6.3590
+  |    grad step 10 loss=6.0624
+  |    grad step 15 loss=5.9052
+  |    grad step 20 loss=5.7040
+  |    grad step 25 loss=5.5355
+  |    grad step 30 loss=5.2493
+[18:29:01]   |  Training done: 934.4s (0 steps/s) loss=5.2493 (v=0.2412 p=4.6922) lr=0.000999 [policy targets: ONE-HOT]
+[18:29:01]   |  Game mix: 4 normal + 0 catalog + 1 endgame + 1 formation + 1 sequence
+[18:29:01]   |  Dispatching 1 workers: [7]
+[18:29:01]   |  Self-play: V2 (C engine + MCTS 35 sims)...
+[18:29:01]   |  4 futures (2 games each)
+  |  [Worker 30368] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W30368] game 1/2: P0 77mv 59.6s (0.77s/mv)
+  |  [W30368] game 2/2: P1 200mv 128.4s (0.64s/mv)
+[18:32:11]   |  Game 1/7: P0 in 77 moves (77 samples)
+[18:32:11]   |  Game 2/7: draw in 200 moves (200 samples)
+  |  [Worker 30368] loaded in 0.1s on cpu, playing 2 games (35 sims)
+  |  [W30368] game 1/2: P0 200mv 140.4s (0.70s/mv)
+  |  [W30368] game 2/2: P1 115mv 75.5s (0.66s/mv)
+[18:35:47]   |  Game 3/7: P0 in 200 moves (200 samples)
+[18:35:47]   |  Game 4/7: P1 in 115 moves (115 samples)
+  |  [Worker 30368] loaded in 0.1s on cpu, playing 2 games (35 sims)
+  |  [W30368] game 1/2: P0 117mv 76.3s (0.65s/mv)
+  |  [W30368] game 2/2: P0 56mv 41.6s (0.74s/mv)
+[18:37:45]   |  Game 5/7: P0 in 117 moves (117 samples)
+[18:37:45]   |  Game 6/7: P0 in 56 moves (56 samples)
+  |  [Worker 30368] loaded in 0.1s on cpu, playing 1 games (35 sims)
+  |  [W30368] game 1/1: P0 72mv 53.0s (0.74s/mv)
+[18:38:38]   |  Game 7/7: P0 in 72 moves (72 samples)
+[18:38:38]   |  Self-play done: 7 games, 837 samples, 577.6s (0.0 games/s)
+[18:38:38]   |  Wins: P0=5 P1=1 draw=1
+[18:38:40]   |  Augmentation: +5419 samples (1.9s) -> buffer=16324/400000
+[18:38:40]   |  Iteration 2 complete: loss=5.2493 elo=1000 games=7 samples=6256
+[18:38:40]   |  AutoTuner: no changes
+[18:38:40]   |  Buffer: 16,324 samples | RAM 41.3% (6.8/16.4GB)
+[18:38:40]   |  Timing: ramora=934.5s sp=577.6s train=934.4s total=1518.4s
+[18:38:40]   +-- Iter 2 done: 1518.4s | 7 games | 6256 samples
+[18:38:40]
+[18:38:44]   Checkpoint saved: hex_checkpoint_2.pt + buffer (16324 samples)
+[18:38:44]   +-- Iter 3/10000 | sims=35 | games=8 | lr=0.0010 | 0.0h
+[18:38:44]   |  ETA: 175.7d (avg 1518s/iter over last 1)
+[18:38:47]   |  ONNX export: 3.7s
+[18:38:47]   |  Training: 30 steps on cpu (batch=32, buffer=16324)...
+  |    grad step 35 loss=5.2884
+  |    grad step 40 loss=5.0733
+  |    grad step 45 loss=4.9244
+  |    grad step 50 loss=4.8398
+  |    grad step 55 loss=4.7199
+  |    grad step 60 loss=4.6597
+[19:46:14]   |  Training done: 1032.8s (0 steps/s) loss=4.6597 (v=0.2544 p=4.0962) lr=0.000996 [policy targets: ONE-HOT]
+[19:46:14]   |  Game mix: 4 normal + 0 catalog + 1 endgame + 1 formation + 1 sequence
+[19:46:14]   |  Dispatching 1 workers: [7]
+[19:46:14]   |  Self-play: V2 (C engine + MCTS 35 sims)...
+[19:46:14]   |  4 futures (2 games each)
+  |  [Worker 38235] loaded in 0.1s on cpu, playing 2 games (35 sims)
+  |  [W38235] game 1/2: P0 137mv 116.8s (0.85s/mv)
+  |  [W38235] game 2/2: P1 194mv 142.9s (0.74s/mv)
+[20:25:46]   |  Game 1/7: P0 in 137 moves (137 samples)
+[20:25:46]   |  Game 2/7: P1 in 194 moves (194 samples)
+  |  [Worker 38235] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W38235] game 1/2: P0 120mv 75.5s (0.63s/mv)
+  |  [W38235] game 2/2: P0 96mv 78.4s (0.82s/mv)
+[20:28:20]   |  Game 3/7: P0 in 120 moves (120 samples)
+[20:28:20]   |  Game 4/7: P0 in 96 moves (96 samples)
+  |  [Worker 38235] loaded in 0.1s on cpu, playing 2 games (35 sims)
+  |  [W38235] game 1/2: P1 91mv 76.2s (0.84s/mv)
+  |  [W38235] game 2/2: P0 176mv 159.6s (0.91s/mv)
+[20:32:16]   |  Game 5/7: P1 in 91 moves (91 samples)
+[20:32:16]   |  Game 6/7: P0 in 176 moves (176 samples)
+  |  [Worker 38235] loaded in 0.1s on cpu, playing 1 games (35 sims)
+  |  [W38235] game 1/1: P1 171mv 196.8s (1.15s/mv)
+[20:37:57]   |  Game 7/7: P1 in 171 moves (171 samples)
+[20:37:57]   |  Self-play done: 7 games, 985 samples, 853.1s (0.0 games/s)
+[20:37:57]   |  Wins: P0=4 P1=3 draw=0
+[20:37:58]   |  Augmentation: +6279 samples (1.0s) -> buffer=23588/400000
+[20:37:58]   |  ELO evaluation (15 games vs 1 generations + baselines, vault=2)...
+  | SealBot loaded (WASM): time=0.3s/move, worker=/home/daniel/Projects/hexo/botWorker-CkQj6wnM.js
+[22:57:02]   |  SealBot eval skipped: SealBot requires at least one stone on the board
+[22:57:02]   |  ELO: 822 (-178) in 4528.3s
+[22:57:02]   |  Iteration 3 complete: loss=4.6597 elo=822 games=7 samples=7264
+[22:57:02]   |  AutoTuner: no changes
+[22:57:02]   |  Buffer: 23,588 samples | RAM 47.4% (7.8/16.4GB)
+[22:57:02]   |  Timing: ramora=1032.9s sp=853.1s train=1032.8s total=6419.2s
+[22:57:02]   +-- Iter 3 done: 6419.2s | 7 games | 7264 samples | ELO 822 (-178)
+[22:57:02]
+[22:57:05]   Checkpoint saved: hex_checkpoint_3.pt + buffer (23588 samples)
+[22:57:05]   +-- Iter 4/10000 | sims=35 | games=8 | lr=0.0010 | 0.0h
+[22:57:05]   |  ETA: 459.2d (avg 3969s/iter over last 2)
+[22:57:07]   |  ONNX export: 2.1s
+[22:57:07]   |  Training: 30 steps on cpu (batch=32, buffer=23588)...
+  |    grad step 65 loss=4.9407
+  |    grad step 70 loss=4.5946
+  |    grad step 75 loss=4.5020
+  |    grad step 80 loss=4.3425
+  |    grad step 85 loss=4.2677
+  |    grad step 90 loss=4.3147
+[00:09:00]   |  Training done: 2398.4s (0 steps/s) loss=4.3147 (v=0.2834 p=3.7162) lr=0.000992 [policy targets: ONE-HOT]
+[00:09:00]   |  Game mix: 4 normal + 0 catalog + 1 endgame + 1 formation + 1 sequence
+[00:09:00]   |  Dispatching 1 workers: [7]
+[00:09:00]   |  Self-play: V2 (C engine + MCTS 35 sims)...
+[00:09:00]   |  4 futures (2 games each)
+  |  [Worker 91275] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W91275] game 1/2: P1 174mv 301.0s (1.73s/mv)
+  |  [W91275] game 2/2: P1 87mv 155.4s (1.79s/mv)
+[00:22:41]   |  Game 1/7: P1 in 174 moves (174 samples)
+[00:22:41]   |  Game 2/7: P1 in 87 moves (87 samples)
+  |  [Worker 91275] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W91275] game 1/2: P0 104mv 143.2s (1.38s/mv)
+  |  [W91275] game 2/2: P0 122mv 190.1s (1.56s/mv)
+[00:33:10]   |  Game 3/7: P0 in 104 moves (104 samples)
+[00:33:10]   |  Game 4/7: P0 in 122 moves (122 samples)
+  |  [Worker 91275] loaded in 0.1s on cpu, playing 2 games (35 sims)
+  |  [W91275] game 1/2: P1 18mv 48.7s (2.71s/mv)
+  |  [W91275] game 2/2: P0 132mv 229.5s (1.74s/mv)
+[00:41:23]   |  Game 5/7: P1 in 18 moves (18 samples)
+[00:41:23]   |  Game 6/7: P0 in 132 moves (132 samples)
+  |  [Worker 91275] loaded in 0.0s on cpu, playing 1 games (35 sims)
+  |  [W91275] game 1/1: P1 163mv 296.6s (1.82s/mv)
+[00:50:17]   |  Game 7/7: P1 in 163 moves (163 samples)
+[00:50:17]   |  Self-play done: 7 games, 800 samples, 1366.7s (0.0 games/s)
+[00:50:17]   |  Wins: P0=3 P1=4 draw=0
+[00:50:18]   |  Augmentation: +5168 samples (1.6s) -> buffer=29556/400000
+[00:50:18]   |  Iteration 4 complete: loss=4.3147 elo=822 games=7 samples=5968
+[00:50:18]   |  AutoTuner: no changes
+[00:50:18]   |  Buffer: 29,556 samples | RAM 48.2% (7.9/16.4GB)
+[00:50:18]   |  Timing: ramora=2398.5s sp=1366.7s train=2398.4s total=3768.9s
+[00:50:18]   +-- Iter 4 done: 3768.9s | 7 games | 5968 samples
+[00:50:18]
+[00:50:23]   Checkpoint saved: hex_checkpoint_4.pt + buffer (29556 samples)
+[00:50:23]   +-- Iter 5/10000 | sims=35 | games=8 | lr=0.0010 | 0.0h
+[00:50:23]   |  ETA: 451.5d (avg 3902s/iter over last 3)
+[00:51:09]   |  ONNX export: 23.2s
+[00:51:09]   |  Training: 30 steps on cpu (batch=32, buffer=29556)...
+  |    grad step 95 loss=4.4496
+  |    grad step 100 loss=4.4052
+  |    grad step 105 loss=4.1153
+  |    grad step 110 loss=4.1737
+  |    grad step 115 loss=4.0161
+  |    grad step 120 loss=3.9667
+[02:03:45]   |  Training done: 2407.7s (0 steps/s) loss=3.9667 (v=0.2448 p=3.4126) lr=0.000986 [policy targets: ONE-HOT]
+[02:03:45]   |  Game mix: 4 normal + 0 catalog + 1 endgame + 1 formation + 1 sequence
+[02:03:45]   |  Dispatching 1 workers: [7]
+[02:03:45]   |  Self-play: V2 (C engine + MCTS 35 sims)...
+[02:03:45]   |  4 futures (2 games each)
+  |  [Worker 118844] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W118844] game 1/2: P0 121mv 185.7s (1.53s/mv)
+  |  [W118844] game 2/2: P0 193mv 299.3s (1.55s/mv)
+[02:18:54]   |  Game 1/7: P0 in 121 moves (121 samples)
+[02:18:54]   |  Game 2/7: P0 in 193 moves (193 samples)
+  |  [Worker 118844] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W118844] game 1/2: P0 72mv 119.1s (1.65s/mv)
+  |  [W118844] game 2/2: P0 124mv 188.0s (1.52s/mv)
+[02:28:30]   |  Game 3/7: P0 in 72 moves (72 samples)
+[02:28:30]   |  Game 4/7: P0 in 124 moves (124 samples)
+  |  [Worker 118844] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W118844] game 1/2: P0 84mv 127.3s (1.52s/mv)
+  |  [W118844] game 2/2: P1 167mv 302.8s (1.81s/mv)
+[02:41:18]   |  Game 5/7: P0 in 84 moves (84 samples)
+[02:41:18]   |  Game 6/7: P1 in 167 moves (167 samples)
+  |  [Worker 118844] loaded in 0.0s on cpu, playing 1 games (35 sims)
+  |  [W118844] game 1/1: P0 105mv 208.6s (1.99s/mv)
+[02:47:26]   |  Game 7/7: P0 in 105 moves (105 samples)
+[02:47:26]   |  Self-play done: 7 games, 866 samples, 1433.5s (0.0 games/s)
+[02:47:26]   |  Wins: P0=6 P1=1 draw=0
+[02:47:27]   |  Augmentation: +5590 samples (0.9s) -> buffer=36012/400000
+[02:47:27]   |  Iteration 5 complete: loss=3.9667 elo=822 games=7 samples=6456
+[02:47:27]   |  AutoTuner: no changes
+[02:47:27]   |  Buffer: 36,012 samples | RAM 50.6% (8.3/16.4GB)
+[02:47:27]   |  Timing: ramora=2407.7s sp=1433.5s train=2407.7s total=3865.4s
+[02:47:27]   +-- Iter 5 done: 3865.4s | 7 games | 6456 samples
+[02:47:27]
+[02:47:31]   Checkpoint saved: hex_checkpoint_5.pt + buffer (36012 samples)
+[02:47:31]   +-- Iter 6/10000 | sims=35 | games=8 | lr=0.0010 | 0.0h
+[02:47:31]   |  ETA: 450.3d (avg 3893s/iter over last 4)
+[02:47:33]   |  ONNX export: 1.8s
+[02:47:33]   |  Training: 30 steps on cpu (batch=32, buffer=36012)...
+  |    grad step 125 loss=4.1352
+  |    grad step 130 loss=4.0555
+  |    grad step 135 loss=3.8771
+  |    grad step 140 loss=3.8004
+  |    grad step 145 loss=3.5822
+  |    grad step 150 loss=3.6857
+[04:02:49]   |  Training done: 2556.0s (0 steps/s) loss=3.6857 (v=0.2185 p=3.1599) lr=0.000978 [policy targets: ONE-HOT]
+[04:02:49]   |  Game mix: 4 normal + 0 catalog + 1 endgame + 1 formation + 1 sequence
+[04:02:49]   |  Dispatching 1 workers: [7]
+[04:02:49]   |  Self-play: V2 (C engine + MCTS 35 sims)...
+[04:02:49]   |  4 futures (2 games each)
+  |  [Worker 148540] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W148540] game 1/2: P0 153mv 239.6s (1.57s/mv)
+  |  [W148540] game 2/2: P0 104mv 145.1s (1.40s/mv)
+[04:14:01]   |  Game 1/7: P0 in 153 moves (153 samples)
+[04:14:01]   |  Game 2/7: P0 in 104 moves (104 samples)
+  |  [Worker 148540] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W148540] game 1/2: P1 95mv 145.7s (1.53s/mv)
+  |  [W148540] game 2/2: P1 35mv 61.2s (1.75s/mv)
+[04:19:40]   |  Game 3/7: P1 in 95 moves (95 samples)
+[04:19:40]   |  Game 4/7: P1 in 35 moves (35 samples)
+  |  [Worker 148540] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W148540] game 1/2: P0 188mv 281.9s (1.50s/mv)
+  |  [W148540] game 2/2: P1 114mv 149.4s (1.31s/mv)
+[04:31:11]   |  Game 5/7: P0 in 188 moves (188 samples)
+[04:31:11]   |  Game 6/7: P1 in 114 moves (114 samples)
+  |  [Worker 148540] loaded in 0.1s on cpu, playing 1 games (35 sims)
+  |  [W148540] game 1/1: P0 154mv 208.9s (1.36s/mv)
+[04:37:01]   |  Game 7/7: P0 in 154 moves (154 samples)
+[04:37:01]   |  Self-play done: 7 games, 843 samples, 1233.6s (0.0 games/s)
+[04:37:01]   |  Wins: P0=4 P1=3 draw=0
+[04:38:33]   |  Augmentation: +5417 samples (49.9s) -> buffer=42272/400000
+[04:38:33]   |  ELO evaluation (35 games vs 3 generations + baselines, vault=5)...
+  | SealBot loaded (WASM): time=0.3s/move, worker=/home/daniel/Projects/hexo/botWorker-CkQj6wnM.js
+[06:34:54]   |  SealBot eval skipped: SealBot requires at least one stone on the board
+[06:34:54]   |  ELO: 940 (+118) in 4302.9s
+[06:34:54]   |  Iteration 6 complete: loss=3.6857 elo=940 games=7 samples=6260
+[06:34:54]   |  AutoTuner: no changes
+[06:34:54]   |  Buffer: 42,272 samples | RAM 48.4% (7.9/16.4GB)
+[06:34:54]   |  Timing: ramora=2556.1s sp=1233.6s train=2556.0s total=8144.4s
+[06:34:54]   +-- Iter 6 done: 8144.4s | 7 games | 6260 samples | ELO 940 (+118)
+[06:34:54]
+[06:34:59]   Checkpoint saved: hex_checkpoint_6.pt + buffer (42272 samples)
+[06:34:59]   +-- Iter 7/10000 | sims=35 | games=8 | lr=0.0010 | 0.0h
+[06:34:59]   |  ETA: 548.7d (avg 4743s/iter over last 5)
+[06:36:33]   |  ONNX export: 52.8s
+[06:36:33]   |  Training: 30 steps on cpu (batch=32, buffer=42272)...
+  |    grad step 155 loss=3.5517
+  |    grad step 160 loss=3.6388
+  |    grad step 165 loss=3.6718
+  |    grad step 170 loss=3.5590
+  |    grad step 175 loss=3.2897
+  |    grad step 180 loss=3.4569
+[07:06:25]   |  Training done: 1414.1s (0 steps/s) loss=3.4569 (v=0.2118 p=2.9284) lr=0.000968 [policy targets: SOFT]
+[07:06:25]   |  Game mix: 4 normal + 0 catalog + 1 endgame + 1 formation + 1 sequence
+[07:06:25]   |  Dispatching 1 workers: [7]
+[07:06:25]   |  Self-play: V2 (C engine + MCTS 35 sims)...
+[07:06:25]   |  4 futures (2 games each)
+  |  [Worker 188148] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W188148] game 1/2: P1 119mv 95.7s (0.80s/mv)
+  |  [W188148] game 2/2: P1 23mv 17.2s (0.75s/mv)
+[07:08:20]   |  Game 1/7: P1 in 119 moves (119 samples)
+[07:08:20]   |  Game 2/7: P1 in 23 moves (23 samples)
+  |  [Worker 188148] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W188148] game 1/2: P1 75mv 59.9s (0.80s/mv)
+  |  [W188148] game 2/2: P0 128mv 103.4s (0.81s/mv)
+[07:11:04]   |  Game 3/7: P1 in 75 moves (75 samples)
+[07:11:04]   |  Game 4/7: P0 in 128 moves (128 samples)
+  |  [Worker 188148] loaded in 0.1s on cpu, playing 2 games (35 sims)
+  |  [W188148] game 1/2: P0 137mv 111.0s (0.81s/mv)
+  |  [W188148] game 2/2: P0 60mv 51.2s (0.85s/mv)
+[07:13:46]   |  Game 5/7: P0 in 137 moves (137 samples)
+[07:13:46]   |  Game 6/7: P0 in 60 moves (60 samples)
+  |  [Worker 188148] loaded in 0.1s on cpu, playing 1 games (35 sims)
+  |  [W188148] game 1/1: P1 46mv 38.2s (0.83s/mv)
+[07:14:25]   |  Game 7/7: P1 in 46 moves (46 samples)
+[07:14:25]   |  Self-play done: 7 games, 588 samples, 480.0s (0.0 games/s)
+[07:14:25]   |  Wins: P0=3 P1=4 draw=0
+[07:14:26]   |  Augmentation: +3868 samples (1.0s) -> buffer=46728/400000
+[07:14:26]   |  Iteration 7 complete: loss=3.4569 elo=940 games=7 samples=4456
+[07:14:26]   |  AutoTuner: no changes
+[07:14:26]   |  Buffer: 46,728 samples | RAM 50.5% (8.3/16.4GB)
+[07:14:26]   |  Timing: ramora=1414.1s sp=480.0s train=1414.1s total=1947.9s
+[07:14:26]   +-- Iter 7 done: 1947.9s | 7 games | 4456 samples
+[07:14:26]
+[07:14:33]   Checkpoint saved: hex_checkpoint_7.pt + buffer (46728 samples)
+[07:14:33]   +-- Iter 8/10000 | sims=35 | games=8 | lr=0.0010 | 0.0h
+[07:14:33]   |  ETA: 494.7d (avg 4277s/iter over last 6)
+[07:14:36]   |  ONNX export: 2.9s
+[07:14:36]   |  Training: 30 steps on cpu (batch=32, buffer=46728)...
+  |    grad step 185 loss=3.5105
+  |    grad step 190 loss=3.5953
+  |    grad step 195 loss=3.3802
+  |    grad step 200 loss=3.4524
+  |    grad step 205 loss=3.3306
+  |    grad step 210 loss=3.2920
+[07:33:35]   |  Training done: 1139.2s (0 steps/s) loss=3.2920 (v=0.2464 p=2.7409) lr=0.000957 [policy targets: SOFT]
+[07:33:35]   |  Game mix: 4 normal + 0 catalog + 1 endgame + 1 formation + 1 sequence
+[07:33:35]   |  Dispatching 1 workers: [7]
+[07:33:35]   |  Self-play: V2 (C engine + MCTS 35 sims)...
+[07:33:35]   |  4 futures (2 games each)
+  |  [Worker 190570] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W190570] game 1/2: P1 200mv 149.8s (0.75s/mv)
+  |  [W190570] game 2/2: P0 169mv 125.9s (0.74s/mv)
+[07:38:13]   |  Game 1/7: draw in 200 moves (200 samples)
+[07:38:13]   |  Game 2/7: P0 in 169 moves (169 samples)
+  |  [Worker 190570] loaded in 0.1s on cpu, playing 2 games (35 sims)
+  |  [W190570] game 1/2: P1 75mv 57.6s (0.77s/mv)
+  |  [W190570] game 2/2: P0 40mv 30.1s (0.75s/mv)
+[07:39:41]   |  Game 3/7: P1 in 75 moves (75 samples)
+[07:39:41]   |  Game 4/7: P0 in 40 moves (40 samples)
+  |  [Worker 190570] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W190570] game 1/2: P0 93mv 70.4s (0.76s/mv)
+  |  [W190570] game 2/2: P0 101mv 74.9s (0.74s/mv)
+[07:42:07]   |  Game 5/7: P0 in 93 moves (93 samples)
+[07:42:07]   |  Game 6/7: P0 in 101 moves (101 samples)
+  |  [Worker 190570] loaded in 0.0s on cpu, playing 1 games (35 sims)
+  |  [W190570] game 1/1: P1 174mv 165.8s (0.95s/mv)
+[07:45:02]   |  Game 7/7: P1 in 174 moves (174 samples)
+[07:45:02]   |  Self-play done: 7 games, 852 samples, 678.0s (0.0 games/s)
+[07:45:02]   |  Wins: P0=4 P1=2 draw=1
+[07:45:03]   |  Augmentation: +5508 samples (1.4s) -> buffer=53088/400000
+[07:45:03]   |  Iteration 8 complete: loss=3.2920 elo=940 games=7 samples=6360
+[07:45:03]   |  AutoTuner: no changes
+[07:45:03]   |  Buffer: 53,088 samples | RAM 46.1% (7.5/16.4GB)
+[07:45:03]   |  Timing: ramora=1139.2s sp=678.0s train=1139.2s total=1821.6s
+[07:45:03]   +-- Iter 8 done: 1821.6s | 7 games | 6360 samples
+[07:45:03]
+[07:45:10]   Checkpoint saved: hex_checkpoint_8.pt + buffer (53088 samples)
+[07:45:10]   +-- Iter 9/10000 | sims=35 | games=8 | lr=0.0010 | 0.0h
+[07:45:10]   |  ETA: 454.1d (avg 3927s/iter over last 7)
+[07:45:13]   |  ONNX export: 2.5s
+[07:45:13]   |  Training: 30 steps on cpu (batch=32, buffer=53088)...
+  |    grad step 215 loss=3.4023
+  |    grad step 220 loss=3.3771
+  |    grad step 225 loss=3.3531
+  |    grad step 230 loss=3.3608
+  |    grad step 235 loss=3.2072
+  |    grad step 240 loss=3.1902
+[08:08:06]   |  Training done: 1373.4s (0 steps/s) loss=3.1902 (v=0.2468 p=2.6369) lr=0.000944 [policy targets: SOFT]
+[08:08:06]   |  Game mix: 4 normal + 0 catalog + 1 endgame + 1 formation + 1 sequence
+[08:08:06]   |  Dispatching 1 workers: [7]
+[08:08:06]   |  Self-play: V2 (C engine + MCTS 35 sims)...
+[08:08:06]   |  4 futures (2 games each)
+  |  [Worker 194829] loaded in 0.2s on cpu, playing 2 games (35 sims)
+  |  [W194829] game 1/2: P0 140mv 206.8s (1.48s/mv)
+  |  [W194829] game 2/2: P1 115mv 157.1s (1.37s/mv)
+[08:14:14]   |  Game 1/7: P0 in 140 moves (140 samples)
+[08:14:14]   |  Game 2/7: P1 in 115 moves (115 samples)
+  |  [Worker 194829] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W194829] game 1/2: P0 81mv 65.4s (0.81s/mv)
+  |  [W194829] game 2/2: P0 132mv 168.9s (1.28s/mv)
+[08:19:51]   |  Game 3/7: P0 in 81 moves (81 samples)
+[08:19:51]   |  Game 4/7: P0 in 132 moves (132 samples)
+  |  [Worker 194829] loaded in 0.0s on cpu, playing 2 games (35 sims)
+  |  [W194829] game 1/2: P1 138mv 152.2s (1.10s/mv)
+  |  [W194829] game 2/2: P0 156mv 252.3s (1.62s/mv)
+[08:31:19]   |  Game 5/7: P1 in 138 moves (138 samples)
+[08:31:19]   |  Game 6/7: P0 in 156 moves (156 samples)
+  |  [Worker 194829] loaded in 0.0s on cpu, playing 1 games (35 sims)
+  |  [W194829] game 1/1: P1 1mv 0.4s (0.43s/mv)
+[08:31:20]   |  Game 7/7: draw in 1 moves (0 samples)
+[08:31:20]   |  Self-play done: 7 games, 762 samples, 1007.0s (0.0 games/s)
+[08:31:20]   |  Wins: P0=4 P1=2 draw=1
+[08:31:21]   |  Augmentation: +4854 samples (0.8s) -> buffer=58704/400000
+[08:31:21]   |  ELO evaluation (35 games vs 3 generations + baselines, vault=8)...
+[16:42:47] Resumed at iter 8
+[16:42:47] CPU train_steps capped to 30
+[17:12:54] [17:12:54]     ELO: 940, Games: 58, LR: 0.00100
+[17:12:54] Resumed at iter 8
+[17:12:54] CPU train_steps capped to 30
+[17:59:04] Iter 9: loss=3.2233 elo=940 games=7
+[17:59:15] [17:59:15]   Checkpoint saved: hex_checkpoint_9.pt + buffer (60320 samples)
